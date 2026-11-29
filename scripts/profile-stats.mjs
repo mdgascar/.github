@@ -11,7 +11,7 @@ import { mkdirSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 
 const ORG = 'mdgascar';
-const SPEC_REPO = 'mdg-utils-spec';
+const SPEC_REPO = 'malagasy-intl-spec';
 const STATS_BRANCH = 'stats';
 const API = 'https://api.github.com';
 const API_VERSION = '2022-11-28';
