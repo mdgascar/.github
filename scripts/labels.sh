@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 # Create or update the standard label set on a repo (idempotent).
 # Usage: scripts/labels.sh <repo-name> [module ...]
-# Example: scripts/labels.sh mdg-utils phone ariary words date
+# Example: scripts/labels.sh malagasy-intl-spec phone-number ariary number-words date-time
 set -euo pipefail
 
 ORG=mdgascar
