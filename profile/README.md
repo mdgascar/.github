@@ -25,6 +25,18 @@ builds those pieces once, carefully, so every developer can reuse them.
 - 🪶 **Small and free:** no dependencies where we can avoid them, MIT licensed.
 - 🌍 **Open to everyone:** issues and pull requests welcome, in English or French.
 
+## 🤝 Contribute
+
+New ideas, features, languages and frameworks are all welcome:
+
+- 💡 **Share an idea:** tell us what Malagasy developers keep rebuilding.
+- 🛠️ **Build a feature:** pick an open issue or propose a new module.
+- 🌐 **Add a language:** port the spec to Python, Go, Ruby, Java, C# and pass the shared test vectors.
+- 🧩 **Add a framework:** Django, Rails, Spring, Next.js, Filament, or any stack you know.
+- 📚 **Check the data:** fix a name, a prefix or a source, or review the Malagasy wording.
+
+Read the [contributing guide](https://github.com/mdgascar/.github/blob/main/CONTRIBUTING.md) and open an issue: you do not need to ask first.
+
 ## 📊 In numbers
 
 <picture>
