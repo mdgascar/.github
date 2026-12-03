@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/mdgascar/.github/main/profile/assets/banner.svg" alt="Mdgascar: open-source tools for Malagasy developers" width="100%">
+<img src="https://raw.githubusercontent.com/mdgascar/.github/main/profile/assets/banner.png" alt="md.gascar: open-source tools for Malagasy developers" width="100%">
 
 <br>
 
@@ -38,17 +38,31 @@ builds those pieces once, carefully, so every developer can reuse them.
 
 ### malagasy-intl
 
-Malagasy number words, Madagascar phone numbers, Ariary amounts, dates and times, for
+Malagasy number words, Madagascar phone numbers, Ariary amounts, and dates and times, for
 JavaScript, TypeScript and PHP (with Laravel and Symfony packages).
 
 `2026` → `enina amby roapolo sy roa arivo` · `0341234567` → `+261 34 12 345 67` · `1500` → `Ar 1 500`
 
-**[Docs and live playground](https://mdgascar.github.io/malagasy-intl-docs/)** ·
+**[Docs and live playground](https://mdgascar.github.io/malagasy-docs/)** ·
 [spec](https://github.com/mdgascar/malagasy-intl-spec) ·
 [JavaScript](https://github.com/mdgascar/malagasy-intl-js) ·
 [PHP](https://github.com/mdgascar/malagasy-intl-php) ·
 [Laravel](https://github.com/mdgascar/malagasy-intl-laravel) ·
 [Symfony](https://github.com/mdgascar/malagasy-intl-symfony)
+
+### malagasy-address
+
+The regions, districts, communes and fokontany of Madagascar, by code or by name, for JavaScript,
+TypeScript and PHP (with Laravel and Symfony packages).
+
+`MG11102` → `Antananarivo Avaradrano` · `avaradrano` → `MG11102`
+
+**[Docs](https://mdgascar.github.io/malagasy-docs/docs/places/)** ·
+[spec](https://github.com/mdgascar/malagasy-address-spec) ·
+[JavaScript](https://github.com/mdgascar/malagasy-address-js) ·
+[PHP](https://github.com/mdgascar/malagasy-address-php) ·
+[Laravel](https://github.com/mdgascar/malagasy-address-laravel) ·
+[Symfony](https://github.com/mdgascar/malagasy-address-symfony)
 
 ### More to come
 
@@ -66,10 +80,7 @@ the [repo template](https://github.com/mdgascar/repo-template).
 
 <div align="center">
 <br>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mdgascar/.github/main/profile/assets/mark-dark.svg">
-  <img src="https://raw.githubusercontent.com/mdgascar/.github/main/profile/assets/mark-light.svg" alt="" width="48">
-</picture>
+<img src="https://raw.githubusercontent.com/mdgascar/.github/main/profile/assets/mark.png" alt="" width="48">
 <br>
 <sub><b>Misaotra betsaka!</b> Thank you for building with us.</sub>
 </div>
