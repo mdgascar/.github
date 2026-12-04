@@ -1,16 +1,12 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/mdgascar/.github/main/profile/assets/banner.png" alt="md.gascar: open-source tools for Malagasy developers" width="100%">
-
-<br>
+**Open-source tools built by and for Malagasy developers.**<br>
+Software that speaks Malagasy and knows Madagascar: its language, its numbers, its money and
+its everyday data, done right and shared with everyone.
 
 [![Open source](https://img.shields.io/badge/open-source-11141a?style=flat-square)](https://github.com/orgs/mdgascar/repositories)
 [![PRs welcome](https://img.shields.io/badge/PRs-welcome-64c34f?style=flat-square)](https://github.com/mdgascar/.github/blob/main/CONTRIBUTING.md)
 [![Made in Madagascar](https://img.shields.io/badge/made%20in-Madagascar%20%F0%9F%87%B2%F0%9F%87%AC-e22b27?style=flat-square)](https://github.com/mdgascar)
-
-**Open-source tools built by and for Malagasy developers.**<br>
-Software that speaks Malagasy and knows Madagascar: its language, its numbers, its money and
-its everyday data, done right and shared with everyone.
 
 </div>
 
