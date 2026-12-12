@@ -1,0 +1,22 @@
+{
+  "updated": "2026-12-12",
+  "repositories": 13,
+  "stars": 41,
+  "forks": 0,
+  "contributors": 1,
+  "commits": 281,
+  "mergedPullRequests": 340,
+  "specVersion": "0.16.0",
+  "modules": 4,
+  "vectors": 680,
+  "languages": {
+    "JavaScript": 26030,
+    "Shell": 3057,
+    "TypeScript": 752350,
+    "Just": 9281,
+    "PHP": 2369641,
+    "MDX": 283028,
+    "Astro": 150702,
+    "CSS": 14340
+  }
+}
